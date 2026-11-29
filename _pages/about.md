@@ -102,7 +102,7 @@ My group has openings for Ph.D. positions starting in Spring/Fall 2027.
 
 <tr>
     <td class="tg-ko0z">2025/01</td>
-    <td class="tg-ko0z"> Our Ph.D. student <b>Yuki Gao</b> has received the prestigious <b>IEEE Antennas and Propagation Society Doctoral Research Grant</b>. Congratulations, Yuki.  </td>
+    <td class="tg-ko0z"> Our Ph.D. student <b>Yuki Gao</b> has received the <b>IEEE Antennas and Propagation Society Doctoral Research Grant</b>. Congratulations, Yuki.  </td>
   </tr> 
 
 <tr>
