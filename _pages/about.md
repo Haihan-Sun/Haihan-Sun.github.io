@@ -30,7 +30,7 @@ My group has openings for Ph.D. positions starting in Spring/Fall 2027.
 <tbody>
 <tr>
     <td class="tg-ko0z">2026/11</td>
-    <td class="tg-ko0z"> Congratulations to our PhD student <b>Chi Wang</b> on receiving the IEEE Antennas and Propagation Society (AP-S) Student Support Award to attend the 2027 National Radio Science Meeting (NRSM) in Boulder, Colorado. We look forward to sharing our research there. </td>
+    <td class="tg-ko0z"> Congratulations to our PhD student <b>Chi Wang</b> on receiving the IEEE Antennas and Propagation Society (AP-S) Student Support Award to attend the 2027 National Radio Science Meeting (NRSM) in Boulder, Colorado. This is a great start to his PhD conference journey, and we look forward to sharing our research there. </td>
 </tr>
 
 <tr>
@@ -50,7 +50,7 @@ My group has openings for Ph.D. positions starting in Spring/Fall 2027.
 
 <tr>
     <td class="tg-ko0z">2026/04</td>
-    <td class="tg-ko0z"> Congratulations to our second-year PhD students, <b>Yuki</b> and <b>Taorui</b>, whose papers both received <b>Honorable Mention</b> in the IEEE AP-S Student Paper Competition. This is a great start to their PhD conference journey, and we look forward to sharing our research this summer at 2026 IEEE International Symposium on Antennas & Propagation. </td>
+    <td class="tg-ko0z"> Congratulations to our PhD students, <b>Yuki</b> and <b>Taorui</b>, whose papers both received <b>Honorable Mention</b> in the IEEE AP-S Student Paper Competition. This is a great start to their PhD conference journey, and we look forward to sharing our research this summer at 2026 IEEE International Symposium on Antennas & Propagation. </td>
 </tr>
 
 <tr>
