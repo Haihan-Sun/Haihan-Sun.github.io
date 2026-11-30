@@ -30,7 +30,7 @@ My group has openings for Ph.D. positions starting in Spring/Fall 2027.
 <tbody>
 <tr>
     <td class="tg-ko0z">2026/11</td>
-    <td class="tg-ko0z"> Congratulations to Chi Wang on receiving the IEEE Antennas and Propagation Society (AP-S) Student Support Award to attend the 2027 National Radio Science Meeting (NRSM) in Boulder, Colorado. We look forward to sharing our research there. </td>
+    <td class="tg-ko0z"> Congratulations to <b>Chi Wang</b> on receiving the IEEE Antennas and Propagation Society (AP-S) Student Support Award to attend the 2027 National Radio Science Meeting (NRSM) in Boulder, Colorado. We look forward to sharing our research there. </td>
 </tr>
 
 <tr>
