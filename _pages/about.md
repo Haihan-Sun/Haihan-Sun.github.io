@@ -44,7 +44,7 @@ My group has openings for Ph.D. positions starting in Spring/Fall 2027.
 </tr>
 
 <tr>
-    <td class="tg-ko0z">2026/05</td>
+    <td class="tg-ko0z">2026/06</td>
     <td class="tg-ko0z"> Haihan received the <b>New Innovator in Food & Agriculture Research Award </b> from the Foundation for Food & Agriculture Research (FFAR). </td>
 </tr>
 
