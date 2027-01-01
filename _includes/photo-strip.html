@@ -1,0 +1,22 @@
+{% include base_path %}
+{% comment %}
+  Full-width photo shown at the bottom of every page, just above the footer.
+  Set in _config.yml:
+
+  footer_photo:
+    image: /files/madison-aerial.jpg
+    alt: "Short description of the photo"
+    credit: "Photo by NAME / UW–Madison"   # optional
+
+  To hide it on one page, add "footer_photo: false" to that page's front matter.
+{% endcomment %}
+{% if site.footer_photo.image and page.footer_photo != false %}
+  {% if site.footer_photo.image contains "://" %}
+    {% capture strip_img %}{{ site.footer_photo.image }}{% endcapture %}
+  {% else %}
+    {% capture strip_img %}{{ site.footer_photo.image | prepend: base_path }}{% endcapture %}
+  {% endif %}
+  <div class="photo-strip" role="img" aria-label="{{ site.footer_photo.alt | default: 'Photo' | escape }}" style="background-image: url('{{ strip_img }}');">
+    {% if site.footer_photo.credit and site.footer_photo.credit != "" %}<span class="photo-strip__credit">{{ site.footer_photo.credit }}</span>{% endif %}
+  </div>
+{% endif %}
