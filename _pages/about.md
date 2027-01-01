@@ -54,7 +54,7 @@ My group has openings for Ph.D. positions starting in Spring/Fall 2027.
 
 <tr>
     <td class="tg-ko0z">2026/04</td>
-    <td class="tg-ko0z"> Congratulations to our PhD students, <b>Yuki</b> and <b>Taorui</b>, whose papers both received <b>Honorable Mention</b> in the IEEE AP-S Student Paper Competition. This is a great start to their PhD conference journey, and we look forward to sharing our research this summer at 2026 IEEE International Symposium on Antennas & Propagation. </td>
+    <td class="tg-ko0z"> Congratulations to our PhD students, <b>Yuki Gao</b> and <b>Taorui Chen</b>, whose papers both received <b>Honorable Mention</b> in the IEEE AP-S Student Paper Competition. This is a great start to their PhD conference journey, and we look forward to sharing our research this summer at 2026 IEEE International Symposium on Antennas & Propagation. </td>
 </tr>
 
 <tr>
