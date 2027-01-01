@@ -1,0 +1,31 @@
+/* ==========================================================================
+   BOTTOM PHOTO STRIP (see _includes/photo-strip.html)
+   Sits at the top of the page footer on every page.
+   ========================================================================== */
+
+/* the footer is pinned to the bottom of the page, so reserve room for the photo */
+body.has-footer-photo {
+  padding-bottom: calc(9em + clamp(170px, 30vw, 420px));
+}
+
+.photo-strip {
+  position: relative;
+  width: 100%;
+  height: clamp(170px, 30vw, 420px);
+  background-color: #1d2a36;
+  background-size: cover;
+  background-position: center 45%;
+  background-repeat: no-repeat;
+
+  /* plain white text, with a soft shadow so it stays readable over light water */
+  &__credit {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    padding: 3px 10px;
+    color: #fff;
+    font-size: $type-size-7;
+    line-height: 1.5;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+  }
+}

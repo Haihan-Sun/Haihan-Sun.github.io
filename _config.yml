@@ -309,3 +309,11 @@ compress_html:
   clippings: all
   ignore:
     envs: development
+
+
+# Photo shown at the bottom of every page, above the footer
+# (see _includes/photo-strip.html)
+footer_photo:
+  image: /files/madison-aerial.jpg
+  alt: "Aerial view of the downtown Madison Isthmus and the Wisconsin State Capitol, with Monona Bay and John Nolen Drive"
+  credit: "Photo by Bryce Richter / UW–Madison"
